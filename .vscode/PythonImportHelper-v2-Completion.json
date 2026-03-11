@@ -666,6 +666,15 @@
         "documentation": {}
     },
     {
+        "label": "traceback",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "traceback",
+        "description": "traceback",
+        "detail": "traceback",
+        "documentation": {}
+    },
+    {
         "label": "requests",
         "kind": 6,
         "isExtraImport": true,
@@ -1190,6 +1199,15 @@
         "description": "Smart-guard-master.Backend.schemas.prediction",
         "peekOfCode": "class PredictionResponse(BaseModel):\n    is_abnormal: bool\n    confidence: float",
         "detail": "Smart-guard-master.Backend.schemas.prediction",
+        "documentation": {}
+    },
+    {
+        "label": "send_email_sync",
+        "kind": 2,
+        "importPath": "Smart-guard-master.Backend.services.email_service",
+        "description": "Smart-guard-master.Backend.services.email_service",
+        "peekOfCode": "def send_email_sync(recipient, sender, password, msg):\n    \"\"\"Synchronous function to send email\"\"\"\n    try:\n        server = smtplib.SMTP(settings.SMTP_SERVER, settings.SMTP_PORT)\n        server.starttls()\n        server.login(sender, password)\n        server.send_message(msg)\n        server.quit()\n        print(f\"✅ Email Alert sent to {recipient}\")\n        return True",
+        "detail": "Smart-guard-master.Backend.services.email_service",
         "documentation": {}
     },
     {
